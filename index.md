@@ -8,8 +8,7 @@ layout: page
 
 
 
-I'm a third-year PhD student in Computer Science at Purdue University advised by [Dr. Abulhair Saparov](https://asaparov.org/) . I'm interested in projects broadly related to the world modeling abilities of LLMs. This is something you typically see studied in game-like environments, but I'd like to see what happens when you shift this paradigm to other domains. I intend to explore this in social reasoning and document understanding problems. Read more about my thoughts for future research below! 
-
+I'm a fourth-year PhD student in Computer Science at Purdue University advised by [Dr. Abulhair Saparov](https://asaparov.org/). I'm interested in grounding chain-of-thought in symbolic state for robust long-horizon reasoning, and inducing world models from observation so agents can learn environment dynamics. This builds on my prior work on Theory of Mind, where I showed LLM ToM performance is bounded by state tracking, and on MCMC-based structure inference for efficient spreadsheet QA.
 ## Education
 - **Purdue University**, PhD in Computer Science *(2023 - Present)*
 - **Pomona College**, B.A in Comptuter Science & Mathematics *(2019-2023)*
